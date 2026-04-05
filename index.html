@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tổng Quan - Quản lý Nhà trọ</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Be+Vietnam+Pro:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="app-dark">
+    <div class="sidebar">
+        <div class="sidebar-header">
+            <div class="logo-icon"><i class="fas fa-home" style="color:#fff;"></i></div>
+            <div class="logo-text">
+                <h1>QuanLyNhaTro</h1>
+                <p>Phần mềm quản lý</p>
+            </div>
+        </div>
+        <nav class="nav-menu">
+            <a href="index.html" class="nav-item active"><i class="fas fa-th-large"></i><span>Tổng quan</span></a>
+            <a href="properties.html" class="nav-item"><i class="fas fa-building"></i><span>Nhà trọ</span></a>
+            <a href="rooms.html" class="nav-item"><i class="fas fa-door-open"></i><span>Phòng</span></a>
+            <a href="tenants.html" class="nav-item"><i class="fas fa-users"></i><span>Người thuê</span></a>
+            <a href="invoices.html" class="nav-item"><i class="fas fa-file-invoice-dollar"></i><span>Hóa đơn</span></a>
+            <a href="transactions.html" class="nav-item"><i class="fas fa-wallet"></i><span>Thu-chi</span></a>
+            <a href="debts.html" class="nav-item"><i class="fas fa-exclamation-circle"></i><span>Công nợ</span></a>
+            <a href="contracts.html" class="nav-item"><i class="fas fa-clock"></i><span>Sắp hết hợp đồng</span></a>
+            <a href="#" class="nav-item"><i class="fas fa-box"></i><span>Tài sản</span></a>
+            <a href="reports.html" class="nav-item"><i class="fas fa-chart-line"></i><span>Báo cáo</span></a>
+            <a href="employees.html" class="nav-item"><i class="fas fa-user-tie"></i><span>Nhân sự</span></a>
+            <a href="settings.html" class="nav-item"><i class="fas fa-cog"></i><span>Cài đặt</span></a>
+        </nav>
+        <div class="sidebar-footer">
+            <div class="sidebar-user">
+                <div class="sidebar-user-avatar"><i class="fas fa-user-circle"></i></div>
+                <div>
+                    <p class="sidebar-user-name">Kiệt</p>
+                    <p class="sidebar-user-role">Chủ trọ</p>
+                </div>
+            </div>
+            <a href="#" class="sidebar-logout"><i class="fas fa-sign-out-alt"></i> Đăng xuất</a>
+        </div>
+    </div>
+    <main class="main-content">
+        <div class="header">
+            <h1>Tổng Quan</h1>
+            <p>Quản lý nhà trọ của bạn</p>
+        </div>
+
+        <section class="section-kiet" aria-labelledby="dash-stats-heading">
+            <h2 id="dash-stats-heading" class="section-title-kiet">Thống kê tổng quan</h2>
+            <div class="kpi-row-primary">
+                <div class="kpi-card-lg kpi-card-lg--revenue">
+                    <div class="kpi-card-lg-top">
+                        <span class="kpi-card-lg-label">Doanh thu</span>
+                        <span class="kpi-card-lg-icon"><i class="fas fa-dollar-sign"></i></span>
+                    </div>
+                    <p class="kpi-card-lg-value">0 đ</p>
+                </div>
+                <div class="kpi-card-lg kpi-card-lg--expense">
+                    <div class="kpi-card-lg-top">
+                        <span class="kpi-card-lg-label">Chi phí</span>
+                        <span class="kpi-card-lg-icon"><i class="fas fa-arrow-down"></i></span>
+                    </div>
+                    <p class="kpi-card-lg-value">0 đ</p>
+                </div>
+                <div class="kpi-card-lg kpi-card-lg--debt">
+                    <div class="kpi-card-lg-top">
+                        <span class="kpi-card-lg-label">Công nợ</span>
+                        <span class="kpi-card-lg-icon"><i class="fas fa-wallet"></i></span>
+                    </div>
+                    <p class="kpi-card-lg-value">5.200.000 đ</p>
+                </div>
+                <div class="kpi-card-lg kpi-card-lg--profit">
+                    <div class="kpi-card-lg-top">
+                        <span class="kpi-card-lg-label">Lợi nhuận</span>
+                        <span class="kpi-card-lg-icon"><i class="fas fa-arrow-up"></i></span>
+                    </div>
+                    <p class="kpi-card-lg-value">—</p>
+                </div>
+            </div>
+            <div class="kpi-row-secondary">
+                <div class="kpi-card-sm kpi-card-sm--blue">
+                    <div class="kpi-card-sm-label"><i class="fas fa-building"></i> Nhà trọ</div>
+                    <div class="kpi-card-sm-value">4</div>
+                </div>
+                <div class="kpi-card-sm kpi-card-sm--violet">
+                    <div class="kpi-card-sm-label"><i class="fas fa-door-open"></i> Tổng phòng trọ</div>
+                    <div class="kpi-card-sm-value">6</div>
+                </div>
+                <div class="kpi-card-sm kpi-card-sm--cyan">
+                    <div class="kpi-card-sm-label"><i class="fas fa-user-check"></i> Đang thuê</div>
+                    <div class="kpi-card-sm-value">4</div>
+                </div>
+                <div class="kpi-card-sm kpi-card-sm--green">
+                    <div class="kpi-card-sm-label"><i class="fas fa-home"></i> Đang trống</div>
+                    <div class="kpi-card-sm-value">1</div>
+                </div>
+                <div class="kpi-card-sm kpi-card-sm--amber">
+                    <div class="kpi-card-sm-label"><i class="fas fa-coins"></i> Đã cọc</div>
+                    <div class="kpi-card-sm-value">1</div>
+                </div>
+            </div>
+        </section>
+
+        <section class="card card--chart-kiet" aria-labelledby="dash-chart-heading">
+            <h2 id="dash-chart-heading" class="card-title">Biểu đồ doanh thu &amp; lợi nhuận</h2>
+            <div class="chart-dual-wrap">
+                <div class="chart-y-axis" aria-hidden="true">
+                    <span>800</span>
+                    <span>600</span>
+                    <span>400</span>
+                    <span>200</span>
+                    <span>0</span>
+                </div>
+                <div class="chart-dual-grid" aria-hidden="true"></div>
+                <div class="chart-dual-bars">
+                    <div class="chart-month-group"><div class="chart-bar chart-bar--profit" style="height:38%"></div><div class="chart-bar chart-bar--revenue" style="height:45%"></div></div>
+                    <div class="chart-month-group"><div class="chart-bar chart-bar--profit" style="height:52%"></div><div class="chart-bar chart-bar--revenue" style="height:48%"></div></div>
+                    <div class="chart-month-group"><div class="chart-bar chart-bar--profit" style="height:45%"></div><div class="chart-bar chart-bar--revenue" style="height:62%"></div></div>
+                    <div class="chart-month-group"><div class="chart-bar chart-bar--profit" style="height:33%"></div><div class="chart-bar chart-bar--revenue" style="height:55%"></div></div>
+                    <div class="chart-month-group"><div class="chart-bar chart-bar--profit" style="height:68%"></div><div class="chart-bar chart-bar--revenue" style="height:72%"></div></div>
+                    <div class="chart-month-group"><div class="chart-bar chart-bar--profit" style="height:41%"></div><div class="chart-bar chart-bar--revenue" style="height:58%"></div></div>
+                    <div class="chart-month-group"><div class="chart-bar chart-bar--profit" style="height:55%"></div><div class="chart-bar chart-bar--revenue" style="height:50%"></div></div>
+                    <div class="chart-month-group"><div class="chart-bar chart-bar--profit" style="height:28%"></div><div class="chart-bar chart-bar--revenue" style="height:35%"></div></div>
+                    <div class="chart-month-group"><div class="chart-bar chart-bar--profit" style="height:60%"></div><div class="chart-bar chart-bar--revenue" style="height:65%"></div></div>
+                    <div class="chart-month-group"><div class="chart-bar chart-bar--profit" style="height:47%"></div><div class="chart-bar chart-bar--revenue" style="height:44%"></div></div>
+                    <div class="chart-month-group"><div class="chart-bar chart-bar--profit" style="height:35%"></div><div class="chart-bar chart-bar--revenue" style="height:52%"></div></div>
+                    <div class="chart-month-group"><div class="chart-bar chart-bar--profit" style="height:72%"></div><div class="chart-bar chart-bar--revenue" style="height:68%"></div></div>
+                </div>
+                <div class="chart-dual-labels">
+                    <span>T1</span><span>T2</span><span>T3</span><span>T4</span><span>T5</span><span>T6</span>
+                    <span>T7</span><span>T8</span><span>T9</span><span>T10</span><span>T11</span><span>T12</span>
+                </div>
+                <div class="chart-legend">
+                    <span><i class="legend-profit" aria-hidden="true"></i> Lợi nhuận</span>
+                    <span><i class="legend-revenue" aria-hidden="true"></i> Doanh thu</span>
+                </div>
+            </div>
+        </section>
+
+        <div class="dashboard-two-col">
+            <section class="card" aria-labelledby="dash-top-tenants">
+                <h2 id="dash-top-tenants" class="card-title">Top người thuê trả tiền cao nhất</h2>
+                <table>
+                    <thead>
+                        <tr>
+                            <th>#</th>
+                            <th>Người thuê</th>
+                            <th>Phòng</th>
+                            <th class="table-num-pos">Tổng tiền</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>1</td>
+                            <td>Nguyễn Văn Trường</td>
+                            <td>GO1</td>
+                            <td class="table-num-pos table-num-pos--income">16tr400</td>
+                        </tr>
+                        <tr>
+                            <td>2</td>
+                            <td>Kiên Nguyễn 1</td>
+                            <td>101</td>
+                            <td class="table-num-pos table-num-pos--income">2tr292</td>
+                        </tr>
+                        <tr>
+                            <td>3</td>
+                            <td>Nguyễn Văn A</td>
+                            <td>203</td>
+                            <td class="table-num-pos table-num-pos--income">1tr443</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </section>
+            <section class="card" aria-labelledby="dash-debt">
+                <h2 id="dash-debt" class="card-title">Khách đang nợ</h2>
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Người thuê</th>
+                            <th>Phòng</th>
+                            <th class="table-num-pos">Tiền đang nợ</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Nguyễn Thái Hòa</td>
+                            <td>GO2</td>
+                            <td class="table-num-pos table-num-pos--debt">3tr6</td>
+                        </tr>
+                        <tr>
+                            <td>Nguyễn Trung Kiên</td>
+                            <td>101</td>
+                            <td class="table-num-pos table-num-pos--debt">7tram7</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </section>
+        </div>
+    </main>
+</body>
+</html>
